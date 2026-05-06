@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Default suite]">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="AARP_Package.Renew_Positivity_Landing_Page">
+        <methods>
+          <include name="setUp"/>
+          <include name="I_check_Renew_logo"/>
+          <include name="I_scroll_down_to_check_Take_action_with_positivity_tools_section"/>
+          <include name="I_scroll_down_to_some_image_from_Explore_articles_section_and_click_on_it"/>
+          <include name="check_article_image_and_image_status"/>
+          <include name="check_Previous_and_Next_Links"/>
+          <include name="check_Related_Articles_section"/>
+          <include name="check_Headline_MetaInfo_and_Content"/>
+          <include name="I_scroll_down_to_check_Ways_to_brighten_your_day_section"/>
+        </methods>
+      </class> <!-- AARP_Package.Renew_Positivity_Landing_Page -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
